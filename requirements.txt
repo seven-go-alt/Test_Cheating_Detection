@@ -1,0 +1,20 @@
+# 核心依赖
+torch>=1.7.0
+torchvision>=0.8.0
+opencv-python>=4.5.0
+numpy>=1.19.0
+Pillow>=8.0.0
+tqdm>=4.50.0
+
+# 人脸识别
+dlib>=19.22.0
+face-recognition>=1.3.0
+
+# 数据库
+PyMySQL>=1.0.0
+
+# OpenPose（需要单独安装，无法通过 pip 直接安装）
+# 请参考 https://github.com/CMU-Perceptual-Computing-Lab/openpose 编译安装
+
+# YOLOv5（项目自带代码在 models/ 下，权重文件需额外下载）
+# 权重下载地址：https://github.com/ultralytics/yolov5/releases
